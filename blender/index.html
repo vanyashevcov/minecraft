@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="format-detection" content="telephone=no">
+<title>Blender — встановлення | IT Академія МаЯПа</title>
+<meta name="claude:search" content="Покрокова інструкція зі встановлення безкоштовної програми для 3D-моделювання Blender перед уроком у Zoom від IT Академії МаЯПа. Користувач обирає комп’ютер (Windows, Mac, Linux), завантажує й запускає програму, вмикає українську мову та відмічає виконані кроки. Світлий дизайн з фіолетовими й жовтими акцентами та темним 3D-вікном з пончиком, кубом і качечкою.">
+<link rel="icon" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bl">
+<header><div class="wrap">
+  <a class="logo" href="#" aria-label="IT Академія МаЯПа — на головну"><img src="img/logo.png" alt="МаЯПа" width="66" height="50"><span>IT Академія<b>МаЯПа</b></span></a>
+  <span class="chip">Урок <b>Blender</b></span>
+</div></header>
+
+<main>
+  <!-- ГОЛОВНА -->
+  <section id="v-home" hidden>
+    <div class="first">
+      <div class="wrap hero">
+        <div class="txt">
+          <span class="tag"><i class="cubeic" aria-hidden="true"></i>Blender · 3D-моделювання · урок у Zoom</span>
+          <h1><span>Готуємось до</span> <mark>уроку Blender</mark></h1>
+          <p class="lead">Встановлення займе 5–10 хвилин. Оберіть комп’ютер, на якому дитина займатиметься, і пройдіть кілька простих кроків. Ні реєстрації, ні паролів не потрібно.</p>
+          <ul class="facts">
+            <li><i class="fi"><svg viewBox="0 0 24 24"><path d="M12 2 3 7v10l9 5 9-5V7Z" fill="#b82998"/><path d="M12 12 3 7m9 5 9-5m-9 5v10" stroke="#fff" stroke-width="1.6" fill="none"/></svg></i>Програма безкоштовна</li>
+            <li><i class="fi"><svg viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="3" fill="#b82998"/><path d="M8 10V7a4 4 0 0 1 8 0" stroke="#8a1f72" stroke-width="2.4" fill="none"/><path d="M3 3l18 18" stroke="#ffc700" stroke-width="2.6" stroke-linecap="round"/></svg></i>Без логінів і паролів</li>
+            <li><i class="fi"><svg viewBox="0 0 24 24"><rect x="2" y="6" width="14" height="12" rx="3" fill="#2d6bff"/><path d="M16 11l6-4v10l-6-4Z" fill="#1747c2"/></svg></i>Урок у Zoom</li>
+          </ul>
+          <a class="mine" id="mine" href="#" hidden></a>
+        </div>
+        <div class="vp" aria-label="3D-сцена: пончик, обраний куб і качечка на сітці" role="img">
+          <div class="vp-bar"><span class="vp-pill">Object Mode ▾</span><span class="vp-m">View</span><span class="vp-m">Select</span><span class="vp-m">Add</span><span class="vp-m">Object</span><span class="vp-dots"><i></i><i class="on"></i><i></i><i></i></span></div>
+          <div class="vp-tools"><i class="on"></i><i></i><i></i><i></i><i></i></div>
+          <canvas data-scene="hero"></canvas>
+          <div class="vp-info">User Perspective<br>(48) Collection | <b>Donut</b></div>
+        </div>
+      </div>
+      <a class="cue" href="#devices" id="cue">Оберіть пристрій<i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg></i></a>
+      <div class="timeline" aria-hidden="true"></div>
+    </div>
+
+    <div class="wrap sec" id="devices">
+      <h2><i class="cubeic lg" aria-hidden="true"></i>Оберіть комп’ютер</h2>
+      <p class="sub" id="dev-sub">Blender працює на комп’ютерах і ноутбуках. Оберіть той, на якому дитина займатиметься.</p>
+      <div class="dev" id="devs"></div>
+      <p class="tabnote"><b>Планшет або телефон?</b> На них Blender не працює — потрібен комп’ютер або ноутбук з мишею.</p>
+    </div>
+  </section>
+
+  <!-- ІНСТРУКЦІЯ -->
+  <section id="v-guide" class="wrap" hidden>
+    <div class="top">
+      <a class="pill back" href="#devices"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M15 6l-6 6 6 6"/></svg>Інший комп’ютер</a>
+      <span class="pill os" id="g-tag"></span>
+    </div>
+    <div class="g-grid">
+      <div>
+        <h1 class="gt" id="g-title"></h1>
+        <div class="prog"><div class="bar" id="bar"></div><b id="cnt">0 / 5</b></div>
+        <div class="win" id="win"><span class="wi"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div><b>Готово до уроку!</b><p>Blender встановлено. Чекаємо на дитину в Zoom.</p></div></div>
+        <div id="steps"></div>
+      </div>
+      <aside>
+        <div class="box warn"><h4><span class="bi">!</span>Зверніть увагу</h4><ul id="warn"></ul></div>
+        <div class="box req"><h4><span class="bi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span>Мінімальні вимоги</h4><ul id="req"></ul><canvas class="req-art" data-scene="sphere" aria-hidden="true"></canvas></div>
+        <div class="box help"><h4><span class="bi">?</span>Щось не виходить?</h4><p id="help"></p><canvas class="help-art" data-scene="duck" aria-hidden="true"></canvas></div>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<!-- ТЕЛЕФОН / ПЛАНШЕТ -->
+<section class="phone" id="v-phone" hidden>
+  <div class="ph-in">
+    <canvas class="ph-art" data-scene="donut" aria-hidden="true"></canvas>
+    <span class="ph-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/><path d="M3 3l18 18" stroke-width="2.4"/></svg></span>
+    <h1 id="ph-title">На цьому пристрої Blender не працює</h1>
+    <p>Blender — програма для <b>комп’ютера або ноутбука</b> (Windows, Mac чи Linux) з мишею. Відкрийте це посилання на комп’ютері — там буде покрокова інструкція.</p>
+    <button class="btn" id="ph-copy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="2.5"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"/></svg>Скопіювати посилання</button>
+    <p class="ph-hint">Надішліть посилання собі в месенджер або на пошту, щоб відкрити на комп’ютері.</p>
+    <button class="ph-skip" id="ph-skip">Все одно переглянути інструкцію</button>
+  </div>
+</section>
+
+<footer><div class="wrap"><img src="img/logo.png" alt="" width="44" height="33"><span>IT Академія МаЯПа</span><small>Blender — безкоштовна програма Blender Foundation</small></div></footer>
+
+<div class="modal" id="vmodal" role="dialog" aria-modal="true" aria-labelledby="vm-title" hidden>
+  <div class="mbox">
+    <div class="mhead"><b id="vm-title">Відеоінструкція</b><button class="mclose" id="vm-close" aria-label="Закрити відео"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+    <div class="mplayer" id="vm-player"></div>
+  </div>
+</div>
+<div class="toast" id="toast" role="status">Скопійовано ✓</div>
+
+<script src="js/data.js"></script>
+<script src="js/art3d.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

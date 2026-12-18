@@ -1,4 +1,5 @@
-"""Збирає сайт в один файл: dist/maiapa-minecraft.html
+"""Збирає сайт в один файл: dist/index.html (+ dist/_redirects для Netlify)
+Папку dist/ можна просто перетягнути на app.netlify.com/drop
 Запуск: python build.py
 Усі стилі, скрипти й логотип вбудовуються всередину файлу.
 Відео (папка video/) не вбудовується — його треба класти поруч із файлом."""
@@ -19,7 +20,17 @@ def inline_js(m):
 html = re.sub(r'<script src="(js/[\w.]+)"></script>', inline_js, html)
 
 assert 'src="js/' not in html and 'href="css/' not in html and 'img/logo.png' not in html
-out = root / 'dist' / 'maiapa-minecraft.html'
-out.parent.mkdir(exist_ok=True)
+dist = root / 'dist'
+dist.mkdir(exist_ok=True)
+for old in dist.glob('*.html'):
+    old.unlink()
+out = dist / 'index.html'
 out.write_text(html, encoding='utf-8')
+# будь-яка адреса віддає головну сторінку, а не 404
+(dist / '_redirects').write_text('/*    /index.html    200\n', encoding='utf-8')
+# відео, якщо є, копіюється поруч
+vid = root / 'video'
+if vid.is_dir():
+    import shutil
+    shutil.copytree(vid, dist / 'video', dirs_exist_ok=True)
 print(out, round(out.stat().st_size / 1024), 'KB')
